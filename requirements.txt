@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+rdflib
+langchain
+langchain-community
+langchain-groq
+faiss-cpu
+sentence-transformers
+python-dotenv
+groq
+dotenv
+langchain-huggingface
+langchain-core
