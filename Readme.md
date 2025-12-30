@@ -2,12 +2,6 @@
 
 An intelligent movie recommendation system that combines **Knowledge Graphs**, **Retrieval Augmented Generation (RAG)**, and **Large Language Models** to provide accurate, explainable answers about movies with zero hallucination.
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.28-red.svg)](https://streamlit.io/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-
-![Demo](demo.png)
-
 ## 🌟 Features
 
 - **🧠 Hybrid AI Architecture**: Combines symbolic reasoning (Knowledge Graphs) with neural generation (LLMs)
@@ -240,10 +234,6 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## 🙏 Acknowledgments
 
 - **Dataset**: [Rounak Banik](https://www.kaggle.com/rounakbanik) for the Kaggle Movies Dataset
@@ -252,13 +242,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Hugging Face**: For Sentence Transformers
 - **Anthropic**: For inspiring explainable AI approaches
 
-## 📧 Contact
-
-Your Name - [@yourtwitter](https://twitter.com/yourtwitter) - your.email@example.com
-
-Project Link: [https://github.com/yourusername/movie-chatbot](https://github.com/yourusername/movie-chatbot)
-
----
 
 ⭐ **Star this repo if you find it helpful!** ⭐
 
@@ -273,17 +256,7 @@ Project Link: [https://github.com/yourusername/movie-chatbot](https://github.com
 - [ ] Implement caching for faster responses
 - [ ] Add multilingual support
 
-## 📸 Screenshots
 
-### Main Interface
-![Main UI](screenshots/main.png)
 
-### Query Results
-![Results](screenshots/results.png)
 
-### Technical Details
-![Technical](screenshots/technical.png)
-
----
-
-**Built with ❤️ for the Knowledge Representation & Reasoning community**
+**Built for the Knowledge Representation & Reasoning community**
